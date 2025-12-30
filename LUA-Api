@@ -1,0 +1,257 @@
+---------------OBS::::::-----------
+Tudo o que estiver aqui é apenas teórico, nada foi testado, qualquer coisa feita usando este conteúdo será por sua conta em risco.!
+
+
+-- WOI (World Of Interaction\ Movies?) --
+woi_SkipMovie - pula filme tocando atualmente
+woi_IsMoviePlaying - há um filme tocando
+---------
+
+-- FE (FrontEnd?) --
+fe_SetCurrentMode - modo atual INGAME ou :??
+fe_ClearObjectives - limpa objetivos atuais
+fe_MissionFail - quando a missão falha ou (falhar missão)
+fe_UpdateObjectivesStatus - atualiza status dos objetivos?
+fe_UpdateObjectivesCount - atualiza a contagem de objetivos?
+fe_IncreaseObjectivesCount - aumenta a quantidade de objetivos?
+fe_RemoveObjetives - remove todos objetivos
+fe_AddObjectivesCount - adiciona tamanho de objetivos?
+fe_AddObjectives - adiciona objetivos?
+fe_MissionSuccess - quando foi concluido uma missão ou (missões)?
+fe_SetObjectivesIconType - define o icone de um objeto?
+fe_RemoveStaticMarker - remove um marcador stático?
+fe_AddStaticMarkersToPauseMenu - adiciona um marcador ao menu?
+fe_AddStaticGOMarker - cria um marcador de 'VÁ'?
+fe_AddStaticMarker - cria um marcador stático?
+fe_AddMarker - adiciona marcador?
+fe_RemoveMarker - remove marcador?
+fe_AddPauseMapMarkers - adiciona marcadores ao mapa?
+fe_AddPlayerMarkerToPauseMap - adiciona marcador d player o mapa?
+fe_RemoveMarkerByCaller - remove marcador por quem o criou\chamou?
+fe_ClearMarkerByCaller - limpa marcador por quem o criou\chamou?
+fe_SetMarkersDimensions - define as dimensões dos marcadores?
+fe_SetMinimapMarkerIconColourByType - define a cor do marcador no minimapa com base no tipo?
+fe_SetMarkerAnimType - define o tipo da animação do marcador
+fe_LockPlayerMapPosition -bloqueia a posição do player no mapa
+fe_SetMarkerVisibilityRadius - define o alcance da visibilidade de um marcador
+fe_SetMarkerRotation - define a rotação do marcador
+fe_SetMarkerLayer - define a camada do marcador
+fe_GetMarkerDescription - obtem descrição do marcador
+fe_SnapToMarker - teleporta para o marcador
+fe_GetMarkerXPos - obtem posição X do marcador
+fe_GetMarkerYPos - obtem posição Y do marcador
+fe_GetMarkerDir - obtem direção do marcador
+fe_GetCachedMarkerCaller - obtem cache do que ?
+fe_GetMaxMarkerIndex - obtem o maximo do index de um marcador
+fe_GetMarkerIconType - obtem o tipo de marcador
+fe_GetMarkerGOH - obtem marcador GO (VÁ)
+fe_EnableUserPausing - habilita ou desabilita função de pause
+fe_GetUsarPausingEnabled - obtem se o player pode pausar
+fe_GetFormattedLocalizedString - ??
+fe_GetEngineOption - ??
+fe_PopupMessage - cria um Popup de mensagem?
+fe_HintMessage - cria uma mensagem de dica?
+fe_Callout - ??
+fe_MissionCallout - ??
+fe_ManagedPopupMessage - ??
+fe_CloseManagedPopup - ??
+fe_ShowHUD
+fe_NewTutorial
+fe_AddTutorial
+fe_ShowHUDElements
+fe_HideHUDElements
+fe_ButtonHintFrame
+fe_Dialogue
+fe_AddTutorialWithImage
+fe_EnableSubtitles
+fe_UnloadTutorial
+fe_StartTutorial
+fe_GetIsTutorialActive
+fe_SetEPGainRates
+fe_SetEPIdleDelay
+fe_ResetLowHealth
+fe_SetLowHealthEffectActive
+fe_GetIsUpgradesStoreAvailable
+fe_SetDialogueUseLongIntro
+fe_GetIsDialogueUsingLongIntro
+fe_InitialieHUDAndSetScreen
+fe_TerminateHUDAndClearScreen
+fe_PostFreeRoam
+fe_ShowLetterBox
+fe_ResetHUD
+fe_OnHudLoaded
+fe_OnHudUnLoaded
+fe_GetHudLoaded
+fe_IsLoggedIn
+fe_IsLoginScreenActive
+fe_EnableLoginTransitions
+fe_CheckStorageAsync
+fe_IsCheckStorageComplete
+fe_IsCheckStorageSuccessful
+fe_CementFileDefinitionExists
+fe_InitiateInstall
+fe_GetInstallState
+fe_GetInstallResult
+fe_GetInstallMemoryRequirements
+fe_UpdateProgressBar
+fe_SetFilesInstalled
+fe_InstallTrophies
+fe_FadeBlack
+fe_GetBuildType
+fe_SetHideHudElementRefCount
+fe_GetHideHudElementRefCount
+fe_ForceShowPopups
+fe_GetEnabledHudElements
+fe_SetMissionIdle
+fe_IsMissionIdle
+fe_IsMissionOpen
+fe_OnObjectiveClose
+fe_OnMissionClose
+fe_OnHintClose
+fe_OnPassiveClose
+fe_CloseMission
+fe_ClosePassive
+fe_CloseHint
+fe_IsObjectivePopupOpen
+fe_IsMissionPopupOpen
+fe_IsHintPopupOpen
+fe_IsPassivePopupOpen
+fe_ShowObjective
+fe_ShowMission
+fe_ShowHint
+fe_ShowPassive
+fe_GetIsTypeWriterActive
+fe_StopTypeWriter
+fe_TypeWriterOutroComplete ??
+fe_SetTypeWriterSpeeds
+fe_StartTypeWriter
+fe_GotoInitialInteractiveScreen
+fe_StopCurrentMovie
+fe_SkipTrailerMovie
+fe_IsMoviePlaying
+fe_PlayTrailerMovie
+fe_UpdateRichPresence
+fe_StopAmbientMovie
+fe_PlayAmbientMovie
+fe_IsNAOnlyRegion
+fe_GetCurrentLanguage
+fe_GetSupportedLanguageAt
+fe_GetNumSupportedLanguages
+fe_PlayAttractMovie
+fe_SetStartUpFlowActive
+fe_BootUplsDone
+fe_ExitGame
+fe_QuitGame
+fe_RestoreGameDBDefault
+fe_GetLocationName
+fe_GetMissionName
+fe_GetNumMissions
+fe_StartGame
+fe_PrepareGameDevSelect
+fe_PrepareGame
+fe_WOIToPauseMenu
+fe_PauseMenuToWOI
+fe_UnpauseGame
+fe_PauseGame
+fe_ToggleHideHUDOption
+fe_EnableCatchupBehavior
+fe_SetMouseVisibility
+fe_SetUpdateEnable
+fe_SetInputFocus
+fe_IsMouseVisible
+fe_SetDeadZone
+fe_EnableOnInput
+fe_SetCurrentMode
+fe_ReleaseResource
+fe_AddRefResource
+fe_LoadResource
+fe_FlushDynamicResources
+fe_PrepareDynamicResources
+fe_UnlockAllControllers
+fe_LockController
+fe_UnregisterEvent
+fe_RegisterEvent
+fe_ReleaseAssert
+fe_GetPlatformType
+fe_TestStreamBusy
+fe_getBlackFadeTypeWriterActive
+fe_blackFadeTypeWriter
+fe_setIsLoadingScreenActive
+fe_getIsLoadingScreenActive
+fe_loadingReadyToFadeUp
+fe_pauseFadeToBlack
+fe_blackFadeSetInputEnabled
+fe_IsCustomFadeToBlackComplete
+fe_fadeScanEdgeBlur
+fe_showScanEdgeBlur
+fe_ShowEdgeBlur
+fe_getCustomBlackFadeActive
+fe_customFadeFromBlack
+fe_loadingFadeToBlack
+fe_customFadeToBlack
+fe_SetBlackFadeOutroComplete
+fe_SetBlackFadeIntroComplete
+fe_RestoreDefaultGDBControlMapping
+fe_SupportsVibration
+fe_GetControlScheme
+fe_IsGamepadAvailable
+fe_GetControllerNameFromSlot
+fe_GetControllerMapTypeFromSlot
+fe_GetControllerName
+fe_GetNumController
+fe_ApplyControllerSettingsFromGDB
+fe_ModifyKeyboardMapping
+fe_GetButtonnameMappedTo
+fe_GetCreditLine
+fe_LoadCreditLine
+fe_PlayEndCredits
+---------
+-- AS --
+---------
+AS_ClearHUDData ???
+AS_GotoAndPlay
+AS_CallASFunction
+AS_Event
+AS_InstallFrontEndFESounds
+AS_InstallInGameFESounds
+AS_InstallPauseMenuFESounds
+AS_Init
+AS_Update
+AS_AutoForward
+AS_ScreenFunction
+AS_SubtitleShow
+AS_SetSubtitles
+AS_HandleInput
+AS_KeyboardEvent
+AS_SetMouseCursorVisibility
+AS_SetMouseCursor
+AS_CreateOverlay
+AS_DestroyOverlay
+AS_OverlayFunction
+AS_ShowAutoSaveIcon
+AS_OnResolutionChange
+--------
+-- DB --
+--------
+db_GetWideString
+db_ResetSubject
+db_IsStorageOperationInProgress
+db_ResetGameSubjects
+db_ResetProfileSubjects
+db_IsSettable
+db_SetString
+db_GetString
+db_SetInt
+db_GetInt
+db_SetFloat
+db_GetFloat
+---------------------
+
+-- RM (RenderModule?) --
+rm_EnablePauseRendering - pode pausar a renderização?
+------------------------
+
+-- OM (ObjectiveMissions?) --
+om_GetObjectives - obtem todos os objetivos?
+om_GetCurObjectives - obtem objetivos atuais?
+-----------------------------
