@@ -41,8 +41,6 @@ woi_IsNodeAutoplay
 woi_IsTargetAvailable
 woi_IsWOITarget
 woi_MarkNPCNode
-WOI_NODE_%d
-WOI_NODE_COMPLETE_TITLE
 woi_OpenNodeID
 woi_OpenScriptedNPCNodeID
 woi_PlayNodePreview
